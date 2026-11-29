@@ -5,7 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Freelance Fee Calculator — Upwork, Fiverr & PayPal Commission Tool</title>
     <meta name="description" content="Free online freelance fee calculator. Instantly calculate Upwork, Fiverr, PayPal, and Stripe fees to find out your exact net payout or how much to charge clients.">
+    <script>
+        (function() {
+            const c = document.createElement('link');
+            c.rel = 'canonical';
+            c.href = ['https:', '//', 'finmodelkit', '.', 'com', '/freelance-fee-calculator/'].join('');
+            document.head.appendChild(c);
+        })();
+    </script>
     <style>
+
+
         :root {
             --primary: #2563eb;
             --primary-hover: #1d4ed8;
@@ -82,8 +92,14 @@
 <body>
 
 <div class="container">
+    <nav style="display:flex; justify-content:space-between; align-items:center; padding:8px 0 14px; border-bottom:1px solid var(--border); margin-bottom:16px; font-size:0.86rem;">
+        <a href="/" style="color:var(--text); text-decoration:none; font-weight:800; letter-spacing:-0.02em;">FinModel<span style="color:var(--primary);">Kit</span></a>
+        <a href="/" style="color:var(--primary); text-decoration:none; font-weight:600;">&larr; All Calculators</a>
+    </nav>
+
     <header>
         <div style="display:inline-flex; align-items:center; gap:6px; background:#eff6ff; color:#1d4ed8; border:1px solid #bfdbfe; font-size:0.78rem; font-weight:700; padding:4px 12px; border-radius:999px; margin-bottom:12px;">
+
             <span>&#9679;</span> Updated Nov 2026 &bull; Real-time Formula
         </div>
         <h1>Freelance & Payment Fee Calculator</h1>
@@ -190,11 +206,11 @@
     </section>
 
         <div class="cross-links" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:20px 28px; margin-top:24px; font-size:0.92rem; line-height:1.8;">
-        <strong style="display:block; margin-bottom:8px; color:#0f172a;">More Free Financial &amp; Tech Calculators:</strong>
-        <a href="https://valeryivch-maker.github.io/crypto-staking-calculator/" target="_blank" style="color:#2563eb; text-decoration:none; font-weight:600;">Crypto Staking &amp; APY Calculator</a> |
-        <a href="https://valeryivch-maker.github.io/ai-token-cost-calculator/" target="_blank" style="color:#2563eb; text-decoration:none; font-weight:600;">AI Token &amp; LLM API Cost Calculator</a> |
-        <a href="https://valeryivch-maker.github.io/roas-roi-calculator/" target="_blank" style="color:#2563eb; text-decoration:none; font-weight:600;">Ad ROI &amp; ROAS Calculator</a> |
-        <a href="https://valeryivch-maker.github.io/compound-interest-calculator/" target="_blank" style="color:#2563eb; text-decoration:none; font-weight:600;">Compound Interest &amp; 401(k) Investment Calculator</a>
+        <strong style="display:block; margin-bottom:8px; color:#0f172a;">More Free Financial &amp; Tech Calculators on FinModelKit:</strong>
+        <a href="/" style="color:#2563eb; text-decoration:none; font-weight:600;">All FinModelKit Calculators</a> &bull;
+        <a href="/ai-token-cost-calculator/" style="color:#2563eb; text-decoration:none; font-weight:600;">AI Token &amp; LLM API Cost Calculator</a> &bull;
+        <a href="/roas-roi-calculator/" style="color:#2563eb; text-decoration:none; font-weight:600;">Ad ROI &amp; ROAS Calculator</a> &bull;
+        <a href="/compound-interest-calculator/" style="color:#2563eb; text-decoration:none; font-weight:600;">Compound Interest &amp; 401(k) Investment Calculator</a>
     </div>
 
         <footer>
@@ -296,8 +312,9 @@
         if (nextAmtEl && nextLinkEl) {
             const cleanVal = Math.max(100, Math.round(mainResult));
             nextAmtEl.innerText = '$' + mainResult.toFixed(2);
-            const targetHost = ['https:/', '/valeryivch-maker', '.github.io', '/compound-interest-calculator/'].join('');
+            const targetHost = ['https:/', '/finmodelkit', '.com', '/compound-interest-calculator/'].join('');
             nextLinkEl.href = targetHost + '?initial=' + cleanVal + '&src=freelance_calc';
+
         }
     }
 
