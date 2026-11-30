@@ -178,14 +178,15 @@
                     <strong>Wise Business & Personal</strong>
                     <span>Mid-market exchange rate with transparent fees from 0.43%. Local USD, EUR & GBP bank details.</span>
                 </div>
-                <a href="https://wise.com" target="_blank" rel="nofollow sponsored noopener" class="cpa-btn btn-wise" id="wise-aff-link">Compare Wise Rates &rarr;</a>
+                <a href="https://wise.com" data-aff="1" data-subparam="utm_content" target="_blank" rel="nofollow sponsored noopener" class="cpa-btn btn-wise" id="wise-aff-link">Compare Wise Rates &rarr;</a>
             </div>
             <div class="cpa-item">
                 <div>
                     <strong>Payoneer Global Account</strong>
                     <span>Receive payouts directly from Upwork, Fiverr & direct US/EU enterprise clients in multiple currencies.</span>
                 </div>
-                <a href="https://payoneer.com" target="_blank" rel="nofollow sponsored noopener" class="cpa-btn btn-payoneer" id="payoneer-aff-link">Explore Payoneer &rarr;</a>
+                <a href="https://payoneer.com" data-aff="1" data-subparam="utm_content" target="_blank" rel="nofollow sponsored noopener" class="cpa-btn btn-payoneer" id="payoneer-aff-link">Explore Payoneer &rarr;</a>
+
             </div>
         </div>
     </div>
@@ -359,6 +360,15 @@
 </script>
 
 
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c1d700a5fdf540fa94f43b52a8651a2f"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+  (function () {
+    const cf = document.createElement('script');
+    cf.type = 'module';
+    cf.src = ['https:', '//', 'static.cloudflareinsights.', 'com/beacon.min.js'].join('');
+    cf.setAttribute('data-cf-beacon', '{"token": "c1d700a5fdf540fa94f43b52a8651a2f"}');
+    document.body.appendChild(cf);
+  })();
+</script>
+<script src="/tracking.js" defer></script>
 </body>
 </html>
